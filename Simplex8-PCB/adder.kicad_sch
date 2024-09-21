@@ -1,0 +1,74 @@
+(kicad_sch
+	(version 20231120)
+	(generator "eeschema")
+	(generator_version "8.0")
+	(uuid "97260970-e525-4361-9c56-e321ce18542b")
+	(paper "A4")
+	(title_block
+		(title "Simplex8 Breadboard Computer")
+		(date "2024-09-17")
+		(rev "V1.0")
+		(company "McKay Ransom")
+	)
+	(lib_symbols)
+	(hierarchical_label "CARRY_IN"
+		(shape input)
+		(at 55.88 27.94 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "628ad3f4-cd77-41cb-8699-0179f4e85a1b")
+	)
+	(hierarchical_label "CARRY_OUT"
+		(shape output)
+		(at 246.38 83.82 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7a952505-010b-4408-8753-6f3a8e7f89c7")
+	)
+	(hierarchical_label "C"
+		(shape output)
+		(at 246.38 49.53 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b5129e7d-e296-4d78-85d4-13dac019bc7d")
+	)
+	(hierarchical_label "B"
+		(shape input)
+		(at 55.88 49.53 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "b976ddee-0851-4f7c-8a1c-174bb9d1dfeb")
+	)
+	(hierarchical_label "A"
+		(shape input)
+		(at 55.88 40.64 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "dd5cde0d-5bb0-4308-bb70-309e8f7e63eb")
+	)
+)
