@@ -1,0 +1,423 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<project source="3.9.0" version="1.0">
+  This file is intended to be loaded by Logisim-evolution v3.9.0(https://github.com/logisim-evolution/).
+
+  <lib desc="#Wiring" name="0">
+    <tool name="Splitter">
+      <a name="bit1" val="0"/>
+      <a name="bit10" val="1"/>
+      <a name="bit11" val="1"/>
+      <a name="bit12" val="1"/>
+      <a name="bit13" val="1"/>
+      <a name="bit14" val="1"/>
+      <a name="bit15" val="1"/>
+      <a name="bit2" val="0"/>
+      <a name="bit3" val="0"/>
+      <a name="bit4" val="0"/>
+      <a name="bit5" val="0"/>
+      <a name="bit6" val="0"/>
+      <a name="bit7" val="0"/>
+      <a name="bit8" val="1"/>
+      <a name="bit9" val="1"/>
+      <a name="incoming" val="16"/>
+    </tool>
+    <tool name="Pin">
+      <a name="appearance" val="classic"/>
+    </tool>
+  </lib>
+  <lib desc="#Gates" name="1"/>
+  <lib desc="#Plexers" name="2"/>
+  <lib desc="#Arithmetic" name="3"/>
+  <lib desc="#Memory" name="4">
+    <tool name="Counter">
+      <a name="appearance" val="classic"/>
+    </tool>
+    <tool name="RAM">
+      <a name="appearance" val="classic"/>
+    </tool>
+  </lib>
+  <lib desc="#I/O" name="5">
+    <tool name="DipSwitch">
+      <a name="facing" val="east"/>
+    </tool>
+  </lib>
+  <lib desc="#TTL" name="6"/>
+  <lib desc="#TCL" name="7"/>
+  <lib desc="#Base" name="8"/>
+  <lib desc="#BFH-Praktika" name="9"/>
+  <lib desc="#Input/Output-Extra" name="10"/>
+  <lib desc="#Soc" name="11"/>
+  <main name="main"/>
+  <options>
+    <a name="gateUndefined" val="ignore"/>
+    <a name="simlimit" val="1000"/>
+    <a name="simrand" val="0"/>
+  </options>
+  <mappings>
+    <tool lib="8" map="Button2" name="Poke Tool"/>
+    <tool lib="8" map="Button3" name="Menu Tool"/>
+    <tool lib="8" map="Ctrl Button1" name="Menu Tool"/>
+  </mappings>
+  <toolbar>
+    <tool lib="8" name="Poke Tool"/>
+    <tool lib="8" name="Edit Tool"/>
+    <tool lib="8" name="Wiring Tool"/>
+    <tool lib="8" name="Text Tool"/>
+    <sep/>
+    <tool lib="0" name="Pin"/>
+    <tool lib="0" name="Pin">
+      <a name="facing" val="west"/>
+      <a name="output" val="true"/>
+    </tool>
+    <sep/>
+    <tool lib="1" name="NOT Gate"/>
+    <tool lib="1" name="AND Gate"/>
+    <tool lib="1" name="OR Gate"/>
+    <tool lib="1" name="XOR Gate"/>
+    <tool lib="1" name="NAND Gate"/>
+    <tool lib="1" name="NOR Gate"/>
+    <sep/>
+    <tool lib="4" name="D Flip-Flop"/>
+    <tool lib="4" name="Register"/>
+  </toolbar>
+  <circuit name="main">
+    <a name="appearance" val="logisim_evolution"/>
+    <a name="circuit" val="main"/>
+    <a name="circuitnamedboxfixedsize" val="true"/>
+    <a name="simulationFrequency" val="1.0"/>
+    <comp lib="0" loc="(220,590)" name="Tunnel">
+      <a name="label" val="UC_MEM_LOAD"/>
+      <a name="labelfont" val="SansSerif bold 8"/>
+    </comp>
+    <comp lib="0" loc="(220,670)" name="Splitter">
+      <a name="bit1" val="0"/>
+      <a name="bit10" val="1"/>
+      <a name="bit11" val="1"/>
+      <a name="bit12" val="1"/>
+      <a name="bit13" val="1"/>
+      <a name="bit14" val="1"/>
+      <a name="bit15" val="1"/>
+      <a name="bit2" val="0"/>
+      <a name="bit3" val="0"/>
+      <a name="bit4" val="0"/>
+      <a name="bit5" val="0"/>
+      <a name="bit6" val="0"/>
+      <a name="bit7" val="0"/>
+      <a name="bit8" val="1"/>
+      <a name="bit9" val="1"/>
+      <a name="incoming" val="16"/>
+    </comp>
+    <comp lib="0" loc="(380,140)" name="Tunnel">
+      <a name="label" val="CLK"/>
+      <a name="labelfont" val="SansSerif bold 8"/>
+    </comp>
+    <comp lib="0" loc="(380,180)" name="Tunnel">
+      <a name="label" val="RESET"/>
+      <a name="labelfont" val="SansSerif bold 8"/>
+    </comp>
+    <comp lib="0" loc="(40,380)" name="Ground"/>
+    <comp lib="0" loc="(420,40)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="UC_END"/>
+      <a name="labelfont" val="SansSerif bold 8"/>
+    </comp>
+    <comp lib="0" loc="(420,60)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="RESET"/>
+      <a name="labelfont" val="SansSerif bold 8"/>
+    </comp>
+    <comp lib="0" loc="(440,330)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="UC_IR_LOAD"/>
+      <a name="labelfont" val="SansSerif bold 8"/>
+    </comp>
+    <comp lib="0" loc="(440,350)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="CLK"/>
+      <a name="labelfont" val="SansSerif bold 8"/>
+    </comp>
+    <comp lib="0" loc="(460,100)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="CLK"/>
+      <a name="labelfont" val="SansSerif bold 8"/>
+    </comp>
+    <comp lib="0" loc="(470,370)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="RESET"/>
+      <a name="labelfont" val="SansSerif bold 8"/>
+    </comp>
+    <comp lib="0" loc="(470,60)" name="Power"/>
+    <comp lib="0" loc="(470,600)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="UC_PC_INC"/>
+      <a name="labelfont" val="SansSerif bold 8"/>
+    </comp>
+    <comp lib="0" loc="(480,20)" name="Constant">
+      <a name="value" val="0x0"/>
+      <a name="width" val="2"/>
+    </comp>
+    <comp lib="0" loc="(490,550)" name="Power"/>
+    <comp lib="0" loc="(490,610)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="CLK"/>
+      <a name="labelfont" val="SansSerif bold 8"/>
+    </comp>
+    <comp lib="0" loc="(50,400)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="CLK"/>
+      <a name="labelfont" val="SansSerif bold 8"/>
+    </comp>
+    <comp lib="0" loc="(500,630)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="RESET"/>
+      <a name="labelfont" val="SansSerif bold 8"/>
+    </comp>
+    <comp lib="0" loc="(510,310)" name="Splitter">
+      <a name="bit1" val="0"/>
+      <a name="bit2" val="0"/>
+      <a name="bit3" val="0"/>
+      <a name="bit4" val="1"/>
+      <a name="bit5" val="1"/>
+      <a name="bit6" val="1"/>
+      <a name="bit7" val="1"/>
+      <a name="incoming" val="8"/>
+    </comp>
+    <comp lib="0" loc="(550,610)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="CLK"/>
+      <a name="labelfont" val="SansSerif bold 8"/>
+    </comp>
+    <comp lib="0" loc="(560,630)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="RESET"/>
+      <a name="labelfont" val="SansSerif bold 8"/>
+    </comp>
+    <comp lib="0" loc="(580,180)" name="Splitter">
+      <a name="bit1" val="0"/>
+      <a name="bit2" val="1"/>
+      <a name="bit3" val="1"/>
+      <a name="bit4" val="1"/>
+      <a name="bit5" val="1"/>
+      <a name="facing" val="west"/>
+      <a name="incoming" val="6"/>
+    </comp>
+    <comp lib="0" loc="(750,460)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="UC_ACC_LOAD"/>
+      <a name="labelfont" val="SansSerif bold 8"/>
+    </comp>
+    <comp lib="0" loc="(750,480)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="CLK"/>
+      <a name="labelfont" val="SansSerif bold 8"/>
+    </comp>
+    <comp lib="0" loc="(890,270)" name="Splitter">
+      <a name="fanout" val="16"/>
+      <a name="incoming" val="16"/>
+    </comp>
+    <comp lib="0" loc="(910,110)" name="Tunnel">
+      <a name="label" val="UC_IR_LOAD"/>
+      <a name="labelfont" val="SansSerif bold 8"/>
+    </comp>
+    <comp lib="0" loc="(910,130)" name="Tunnel">
+      <a name="label" val="UC_PC_INC"/>
+      <a name="labelfont" val="SansSerif bold 8"/>
+    </comp>
+    <comp lib="0" loc="(910,150)" name="Tunnel">
+      <a name="label" val="UC_ADDR_OUT"/>
+      <a name="labelfont" val="SansSerif bold 8"/>
+    </comp>
+    <comp lib="0" loc="(910,260)" name="Tunnel">
+      <a name="label" val="UC_END"/>
+      <a name="labelfont" val="SansSerif bold 8"/>
+    </comp>
+    <comp lib="0" loc="(920,430)" name="Ground"/>
+    <comp lib="0" loc="(950,480)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="UC_ADDR_OUT"/>
+      <a name="labelfont" val="SansSerif bold 8"/>
+    </comp>
+    <comp lib="0" loc="(970,120)" name="Tunnel">
+      <a name="label" val="UC_MEM_LOAD"/>
+      <a name="labelfont" val="SansSerif bold 8"/>
+    </comp>
+    <comp lib="0" loc="(970,140)" name="Tunnel">
+      <a name="label" val="UC_ACC_LOAD"/>
+      <a name="labelfont" val="SansSerif bold 8"/>
+    </comp>
+    <comp lib="1" loc="(340,400)" name="Controlled Buffer">
+      <a name="width" val="8"/>
+    </comp>
+    <comp lib="1" loc="(450,50)" name="OR Gate">
+      <a name="size" val="30"/>
+    </comp>
+    <comp lib="1" loc="(700,260)" name="PLA">
+      <a name="in_width" val="6"/>
+      <a name="label" val="UC"/>
+      <a name="out_width" val="16"/>
+      <a name="table">000000 1000000000000111 # NOP
+000000 0000000000001110 # IMM
+000000 0000000000000000
+</a>
+    </comp>
+    <comp lib="1" loc="(960,470)" name="Controlled Buffer">
+      <a name="width" val="8"/>
+    </comp>
+    <comp lib="3" loc="(920,470)" name="Adder"/>
+    <comp lib="4" loc="(440,280)" name="Register">
+      <a name="appearance" val="logisim_evolution"/>
+      <a name="label" val="IR"/>
+    </comp>
+    <comp lib="4" loc="(510,590)" name="Counter">
+      <a name="appearance" val="classic"/>
+      <a name="label" val="PC_L"/>
+    </comp>
+    <comp lib="4" loc="(530,140)" name="Counter">
+      <a name="appearance" val="classic"/>
+      <a name="max" val="0x3"/>
+      <a name="width" val="2"/>
+    </comp>
+    <comp lib="4" loc="(570,590)" name="Counter">
+      <a name="appearance" val="classic"/>
+      <a name="label" val="PC_H"/>
+    </comp>
+    <comp lib="4" loc="(610,90)" name="ROM">
+      <a name="addrWidth" val="6"/>
+      <a name="appearance" val="classic"/>
+      <a name="contents">addr/data: 6 16
+8007 0 0 0 e 8007 0 0
+18 8007
+</a>
+      <a name="dataWidth" val="16"/>
+    </comp>
+    <comp lib="4" loc="(70,310)" name="RAM">
+      <a name="addrWidth" val="16"/>
+      <a name="appearance" val="classic"/>
+      <a name="asyncread" val="true"/>
+      <a name="type" val="nonvolatile"/>
+    </comp>
+    <comp lib="4" loc="(750,410)" name="Register">
+      <a name="appearance" val="logisim_evolution"/>
+      <a name="label" val="ACC"/>
+    </comp>
+    <comp lib="5" loc="(360,140)" name="Button">
+      <a name="label" val="CLK"/>
+    </comp>
+    <comp lib="5" loc="(360,180)" name="Button">
+      <a name="label" val="RESET"/>
+    </comp>
+    <wire from="(240,650)" to="(520,650)"/>
+    <wire from="(240,660)" to="(580,660)"/>
+    <wire from="(30,320)" to="(30,670)"/>
+    <wire from="(30,320)" to="(70,320)"/>
+    <wire from="(30,670)" to="(220,670)"/>
+    <wire from="(310,400)" to="(320,400)"/>
+    <wire from="(330,410)" to="(330,550)"/>
+    <wire from="(340,400)" to="(360,400)"/>
+    <wire from="(360,140)" to="(380,140)"/>
+    <wire from="(360,180)" to="(380,180)"/>
+    <wire from="(360,310)" to="(360,400)"/>
+    <wire from="(360,310)" to="(440,310)"/>
+    <wire from="(360,400)" to="(630,400)"/>
+    <wire from="(40,360)" to="(40,380)"/>
+    <wire from="(40,360)" to="(70,360)"/>
+    <wire from="(450,50)" to="(450,80)"/>
+    <wire from="(450,80)" to="(500,80)"/>
+    <wire from="(460,100)" to="(460,170)"/>
+    <wire from="(460,170)" to="(510,170)"/>
+    <wire from="(470,150)" to="(500,150)"/>
+    <wire from="(470,60)" to="(470,150)"/>
+    <wire from="(470,60)" to="(510,60)"/>
+    <wire from="(470,600)" to="(480,600)"/>
+    <wire from="(480,140)" to="(500,140)"/>
+    <wire from="(480,20)" to="(480,140)"/>
+    <wire from="(490,550)" to="(490,570)"/>
+    <wire from="(490,550)" to="(550,550)"/>
+    <wire from="(50,380)" to="(50,400)"/>
+    <wire from="(50,380)" to="(70,380)"/>
+    <wire from="(500,310)" to="(510,310)"/>
+    <wire from="(500,610)" to="(500,630)"/>
+    <wire from="(500,80)" to="(500,130)"/>
+    <wire from="(510,160)" to="(510,170)"/>
+    <wire from="(510,590)" to="(520,590)"/>
+    <wire from="(510,60)" to="(510,120)"/>
+    <wire from="(510,600)" to="(540,600)"/>
+    <wire from="(520,160)" to="(520,180)"/>
+    <wire from="(520,590)" to="(520,650)"/>
+    <wire from="(530,140)" to="(560,140)"/>
+    <wire from="(530,300)" to="(550,300)"/>
+    <wire from="(550,200)" to="(550,300)"/>
+    <wire from="(550,200)" to="(560,200)"/>
+    <wire from="(550,550)" to="(550,570)"/>
+    <wire from="(560,140)" to="(560,190)"/>
+    <wire from="(560,610)" to="(560,630)"/>
+    <wire from="(570,590)" to="(580,590)"/>
+    <wire from="(580,180)" to="(600,180)"/>
+    <wire from="(580,590)" to="(580,660)"/>
+    <wire from="(60,370)" to="(60,550)"/>
+    <wire from="(60,370)" to="(70,370)"/>
+    <wire from="(60,550)" to="(330,550)"/>
+    <wire from="(60,550)" to="(60,590)"/>
+    <wire from="(60,590)" to="(220,590)"/>
+    <wire from="(600,100)" to="(600,180)"/>
+    <wire from="(600,100)" to="(610,100)"/>
+    <wire from="(600,180)" to="(600,260)"/>
+    <wire from="(600,260)" to="(700,260)"/>
+    <wire from="(630,380)" to="(630,400)"/>
+    <wire from="(630,380)" to="(970,380)"/>
+    <wire from="(630,400)" to="(630,440)"/>
+    <wire from="(630,440)" to="(750,440)"/>
+    <wire from="(810,440)" to="(840,440)"/>
+    <wire from="(840,440)" to="(840,480)"/>
+    <wire from="(840,440)" to="(870,440)"/>
+    <wire from="(840,480)" to="(880,480)"/>
+    <wire from="(850,150)" to="(880,150)"/>
+    <wire from="(870,440)" to="(870,460)"/>
+    <wire from="(870,460)" to="(880,460)"/>
+    <wire from="(880,150)" to="(880,270)"/>
+    <wire from="(880,270)" to="(890,270)"/>
+    <wire from="(900,430)" to="(900,450)"/>
+    <wire from="(900,430)" to="(920,430)"/>
+    <wire from="(910,120)" to="(970,120)"/>
+    <wire from="(910,140)" to="(970,140)"/>
+    <wire from="(910,250)" to="(950,250)"/>
+    <wire from="(920,470)" to="(940,470)"/>
+    <wire from="(960,470)" to="(970,470)"/>
+    <wire from="(970,380)" to="(970,470)"/>
+  </circuit>
+  <circuit name="Control">
+    <a name="appearance" val="logisim_evolution"/>
+    <a name="circuit" val="Control"/>
+    <a name="circuitnamedboxfixedsize" val="true"/>
+    <a name="simulationFrequency" val="1.0"/>
+    <comp lib="0" loc="(160,140)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="RESET"/>
+    </comp>
+    <comp lib="0" loc="(160,200)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="CLK"/>
+    </comp>
+    <comp lib="0" loc="(160,240)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="UC_END"/>
+    </comp>
+    <comp lib="0" loc="(190,300)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="OPCODE"/>
+      <a name="width" val="4"/>
+    </comp>
+    <comp lib="0" loc="(660,330)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="west"/>
+      <a name="label" val="CTRL"/>
+      <a name="output" val="true"/>
+      <a name="radix" val="16"/>
+      <a name="width" val="16"/>
+    </comp>
+    <wire from="(160,140)" to="(220,140)"/>
+    <wire from="(160,200)" to="(180,200)"/>
+    <wire from="(160,240)" to="(170,240)"/>
+    <wire from="(570,330)" to="(660,330)"/>
+  </circuit>
+</project>

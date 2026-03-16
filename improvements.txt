@@ -1,0 +1,27 @@
+
+
+Logic improvements
+- Add new register 0 (different from ACC?)
+- Reduce the number of regisgters (8?)
+- Simplify logic and reduce logic gates where possible?
+- Why can't we use all-in-one ALU?
+- Look up table for Instruction decoding logic??
+- Look into OTP chips with same footprint as EEPROM?
+- Share Reg1/ADDR bus with REG to ALU Bus
+- Share Instruction/Data bus to allow self-execution... (would reduce space available...)
+
+Physical Improvements
+- PCB
+- Connectios for Power, Controllers, Display, etc
+- Connection for arduino
+- Program card with EEPROM?
+- 2nd memory and RAM slots? that would be cool...
+- Go crazy and be all modular?? (Maybe later lol...)
+
+Peripheral Ideas:
+- VGA display
+- Simple speaker
+- Serial line
+- Keyboard support?
+- Real controllers
+
